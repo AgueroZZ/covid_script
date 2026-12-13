@@ -32,6 +32,11 @@ config <- read_analysis_config(here::here("config", "analysis.yml"))
 registry <- read_reporting_registry()
 panels <- registry$panels[registry$panels$output_id == "figure_05", ]
 panels <- panels[order(panels$position), ]
+# Hold panel (d) at its historical age group for the panel (f) comparison.
+panel_d <- panels$panel_id == "d"
+panels$data_age_group[panel_d] <- "0-44"
+panels$estimand_age_groups[panel_d] <- "0-44"
+panels$display_label[panel_d] <- "0-44, US"
 data <- readr::read_csv(arguments$input, show_col_types = FALSE)
 data <- smooth_reporting_trajectory(data, region = "Europe", bandwidth_days = 14)
 

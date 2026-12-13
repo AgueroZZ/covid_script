@@ -96,7 +96,7 @@ render_complete_figure <- function(data, output, config, panels) {
     output,
     config,
     panels,
-    y_limits = c(-0.2, 0.5),
+    y_limits = c(-0.3, 0.7),
     y_label = "P-score difference (F-M)",
     interval = "dashed",
     x_limits = list(
@@ -106,8 +106,8 @@ render_complete_figure <- function(data, output, config, panels) {
   )
 }
 
-render_us_comparison_grid <- function(variants, output, config) {
-  display_ages <- c("0-84", "0-44", "65-84")
+render_us_comparison_grid <- function(variants, output, config, panels) {
+  display_ages <- panels$data_age_group[panels$region == "United States"]
   method_labels <- c(
     exclude_idaho_new_mexico = "Exclude Idaho and New Mexico",
     exclude_idaho = "Exclude Idaho only",
@@ -127,7 +127,7 @@ render_us_comparison_grid <- function(variants, output, config) {
           age,
           paste0(method_labels[[method]], "; ages ", age),
           config,
-          y_limits = c(-0.2, 0.5),
+          y_limits = c(-0.3, 0.7),
           y_label = "P-score difference (F-M)",
           interval = "dashed",
           include_legend = panel_index == 1L,
@@ -198,7 +198,8 @@ for (method in names(complete_inputs)) {
 render_us_comparison_grid(
   variants,
   file.path(arguments$output_root, "figure_05_us_three_method_grid.pdf"),
-  config
+  config,
+  panels
 )
 
 numerical_summary <- dplyr::bind_rows(

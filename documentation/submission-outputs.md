@@ -20,9 +20,10 @@ definitions are stored in `config/reporting_outputs.csv` and
 - Figure 4 reports inverse-variance-pooled pointwise P-score trajectories. Its
   combined-age panels represent ages 40--79 in both regions.
 - Figure 5 reports pooled pointwise female-minus-male P-score differences.
-  Positive values indicate higher female P-scores. The European combined-age
-  panel represents ages 40--79, and the United States combined-age panel
-  represents ages 0--84.
+  Positive values indicate higher female P-scores. From top to bottom, the
+  European panels cover ages 40–79, 40–59, and 60–79. The US panels cover
+  ages 0–84, 45–64, and 65–84. All six panels use the same vertical scale
+  from −0.3 to 0.7.
 - Table 1 reports wave-level P-scores from the fixed output-specific cohorts.
 
 England-and-Wales and Ireland age bands do not coincide exactly with the

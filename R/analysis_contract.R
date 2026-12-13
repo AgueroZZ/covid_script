@@ -323,6 +323,13 @@ analysis_contract_validate_reporting <- function(contract) {
     "US Table 1 cohort"
   )
 
+  middle_age <- contract$scientific_contract$reporting_estimands$figure_05$us_middle_age_panel
+  analysis_contract_assert_equal(
+    middle_age$components, "45-64", "Figure 5(d) US age components"
+  )
+  analysis_contract_assert_equal(
+    middle_age$display_age_group, "45-64", "Figure 5(d) US display age"
+  )
   expected_panels <- tibble::tribble(
     ~output_id, ~panel_id, ~data_age_group,
     "figure_04", "a", "40-79",
@@ -334,7 +341,7 @@ analysis_contract_validate_reporting <- function(contract) {
     "figure_05", "a", "40-79",
     "figure_05", "b", "0-84",
     "figure_05", "c", "40-59",
-    "figure_05", "d", "0-44",
+    "figure_05", "d", middle_age$display_age_group,
     "figure_05", "e", "60-79",
     "figure_05", "f", "65-84"
   )

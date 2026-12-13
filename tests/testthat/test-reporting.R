@@ -126,7 +126,7 @@ test_that("six-panel trajectories render recorded estimand statuses", {
     ),
     tidyr::crossing(
       region = "United States",
-      age_group = c("0-84", "0-44", "65-84"),
+      age_group = c("0-84", "45-64", "65-84"),
       vaccination_group = c("high", "low"),
       date = dates
     )
@@ -140,7 +140,7 @@ test_that("six-panel trajectories render recorded estimand statuses", {
     figure_05_output,
     config,
     figure_05_panels,
-    y_limits = c(-0.2, 0.5),
+    y_limits = c(-0.3, 0.7),
     y_label = "P-score difference (F-M)",
     interval = "dashed"
   )

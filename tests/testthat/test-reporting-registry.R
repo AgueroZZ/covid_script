@@ -59,6 +59,11 @@ test_that("submission output registry covers the authoritative document", {
     ],
     "40-79"
   )
+  panel_d <- panels[panels$output_id == "figure_05" & panels$panel_id == "d", ]
+  expect_equal(panel_d$region, "United States")
+  expect_equal(panel_d$data_age_group, "45-64")
+  expect_equal(panel_d$estimand_age_groups, "45-64")
+  expect_equal(panel_d$display_label, "45-64, US")
   expect_equal(
     panels$data_age_group[
       panels$output_id == "figure_05" & panels$panel_id == "f"

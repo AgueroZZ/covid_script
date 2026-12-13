@@ -240,6 +240,7 @@ if (any(page_dirty)) {
 code_pages <- c(
   sprintf("figure_%02d.html", 1:5),
   "table_01.html",
+  "table_02.html",
   "supplementary.html",
   "data_sources.html",
   "reproduction.html"

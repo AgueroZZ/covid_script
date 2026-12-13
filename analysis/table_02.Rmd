@@ -1,0 +1,33 @@
+---
+title: "Table 2: Excess deaths per 100,000 by sex and wave"
+site: workflowr::wflow_site
+output: workflowr::wflow_html
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+```
+
+```{r table-02-display, echo=FALSE, results="asis"}
+page <- readLines(
+  here::here("tables", "appendix", "table_02_wave_excess_rates.html"),
+  encoding = "UTF-8"
+)
+start <- match("<body>", page)
+end <- match("</body></html>", page)
+stopifnot(start < end)
+cat(page[(start + 1L):(end - 1L)], sep = "\n")
+```
+
+<div class="publication-links">[Download CSV](assets/tables/table_02_wave_excess_rates.csv) · [Open standalone HTML table](assets/tables/table_02_wave_excess_rates.html)</div>
+
+## Reproducible code
+
+The calculation uses the same jurisdictions, age groups and observed periods as
+[Table 1](table_01.html). It combines the [wave summaries](assets/supplementary/downloads/wave_summary.csv)
+with annual population estimates. To reproduce the table, run
+`Rscript scripts/reporting/table_02_wave_excess_rates.R --download`{style="white-space:normal;overflow-wrap:anywhere"} from the
+repository root. The script checks both population files against their SHA-256 hashes.
+
+```{r table-02-source, code=readLines(here::here("scripts", "reporting", "table_02_wave_excess_rates.R")), eval=FALSE}
+```

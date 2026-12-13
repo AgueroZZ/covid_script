@@ -37,7 +37,7 @@ rendered <- render_six_panel_trajectory(
   arguments$output,
   config,
   panels,
-  y_limits = c(-0.2, 0.5),
+  y_limits = c(-0.3, 0.7),
   y_label = "P-score difference (F-M)",
   interval = "dashed",
   title_position = "top",

@@ -210,6 +210,7 @@ draw_wave_annotations <- function(config, y_position) {
       midpoint,
       y_position,
       labels = tools::toTitleCase(definitions$wave[[index]]),
+      xpd = TRUE,
       srt = 45,
       cex = 0.7
     )
@@ -283,6 +284,10 @@ draw_trajectory_panel <- function(
   colors <- c(high = "#4C5FFF", low = "#FF4D4D")
   first <- selected[selected$vaccination_group == groups[[1]], ]
   first <- first[order(first$date), ]
+  if (interval == "dashed") {
+    old_lab <- graphics::par(lab = c(5, 10, 7))
+    on.exit(graphics::par(old_lab), add = TRUE)
+  }
   graphics::plot(
     as.Date(first$date),
     first$mean,
@@ -306,7 +311,9 @@ draw_trajectory_panel <- function(
     graphics::lines(dates, current$mean, col = colors[[group]], lwd = 1.6)
   }
   graphics::abline(h = 0, lty = 2, col = "grey35")
-  draw_wave_annotations(config, y_limits[[2]] - diff(y_limits) * 0.09)
+  # Keep wave labels above the peak of the European interval in Figure 5.
+  label_offset <- if (interval == "dashed") 0 else 0.09
+  draw_wave_annotations(config, y_limits[[2]] - diff(y_limits) * label_offset)
   if (title_position == "bottom") {
     graphics::mtext(title, side = 1, line = 2.4, cex = 0.9)
   } else {

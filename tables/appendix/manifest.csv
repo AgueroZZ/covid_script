@@ -1,0 +1,3 @@
+"artifact_id","manuscript_label","format","public_path","source_freeze","source_relative_path","bytes","sha256","metadata","generation_script"
+"table_02","Table 2","csv","tables/appendix/table_02_wave_excess_rates.csv","","output/tables/table_02/table_02_wave_excess_rates.csv",2899,"5b6344a21084ba593fbc8ce481553bb47f790f207a007ed174be6098f91652c4","rows=26; columns=9","scripts/reporting/table_02_wave_excess_rates.R"
+"table_02","Table 2","html","tables/appendix/table_02_wave_excess_rates.html","","output/tables/table_02/table_02_wave_excess_rates.html",8828,"9ebf4b63e43a8a6db0d2ec1b590922083fbe3346331e481700a03fbb9ea3c47d","","scripts/publication/sync_table_02.R"

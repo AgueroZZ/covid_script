@@ -28,6 +28,12 @@ test_that("final manuscript analysis contract validates across registries", {
   expect_equal(result$summary$value[result$summary$check == "adopted_outputs"], "6")
 })
 
+test_that("contract checks the US age stratum in Figure 5(d)", {
+  contract <- read_manuscript_analysis_contract()
+  contract$scientific_contract$reporting_estimands$figure_05$us_middle_age_panel$components <- "0-44"
+  expect_error(analysis_contract_validate_reporting(contract), "Figure 5\\(d\\) US age components")
+})
+
 test_that("contract rejects endpoint drift", {
   contract <- read_manuscript_analysis_contract()
   contract$scientific_contract$endpoints$us_sex <- "2023-09-30"

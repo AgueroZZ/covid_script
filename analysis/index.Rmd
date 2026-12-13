@@ -18,7 +18,7 @@ for a multi-country study of excess mortality during the COVID-19 pandemic.
 The repository contains the exact source snapshots used for the analysis and
 separates computationally intensive model fitting from lightweight reporting.
 
-## Manuscript figures and table
+## Manuscript figures and tables
 
 Each page provides the manuscript caption, the code used to construct the
 publication artifact from precomputed analysis results, and downloadable output.
@@ -31,6 +31,7 @@ publication artifact from precomputed analysis results, and downloadable output.
 | [Figure 4](figure_04.html) | P-scores by vaccination group over time |
 | [Figure 5](figure_05.html) | Female-minus-male P-score differences over time |
 | [Table 1](table_01.html) | Wave-specific P-scores for selected regions |
+| [Table 2](table_02.html) | Cumulative excess deaths per 100,000 by sex and wave |
 
 ## Regional analyses
 
@@ -56,4 +57,4 @@ and [reproduction instructions](reproduction.html) for details.
 
 Model fits and posterior draws are intentionally excluded from Git because they
 are large and computationally expensive to recreate. Website generation reads
-the tracked publication figures and table and does not refit any model.
+the publication figures and tables and does not refit any model.

@@ -26,6 +26,8 @@ navbar:
           href: figure_05.html
         - text: "Table 1"
           href: table_01.html
+        - text: "Table 2"
+          href: table_02.html
     - text: "Supplementary"
       menu:
         - text: "Overview and downloads"

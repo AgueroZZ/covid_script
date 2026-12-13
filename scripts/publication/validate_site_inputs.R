@@ -8,7 +8,8 @@ validate_site_inputs <- function(project_root = ".") {
   project_root <- normalizePath(project_root, winslash = "/", mustWork = TRUE)
   manifests <- c(
     file.path(project_root, "figures", "manuscript", "manifest.csv"),
-    file.path(project_root, "tables", "manuscript", "manifest.csv")
+    file.path(project_root, "tables", "manuscript", "manifest.csv"),
+    file.path(project_root, "tables", "appendix", "manifest.csv")
   )
   if (any(!file.exists(manifests))) {
     stop("Publication manifests are missing.")
@@ -18,10 +19,10 @@ validate_site_inputs <- function(project_root = ".") {
     rbind,
     lapply(manifests, utils::read.csv, stringsAsFactors = FALSE, check.names = FALSE)
   )
-  expected_formats <- c(pdf = 5L, png = 5L, csv = 1L, html = 1L)
+  expected_formats <- c(pdf = 5L, png = 5L, csv = 2L, html = 2L)
   observed_formats <- table(factor(records$format, levels = names(expected_formats)))
   if (!identical(unname(as.integer(observed_formats)), unname(expected_formats))) {
-    stop("Publication manifests must contain five PDFs, five PNGs, one CSV, and one HTML table.")
+    stop("Publication manifests must contain five PDFs, five PNGs, two CSVs and two HTML tables.")
   }
 
   artifact_paths <- file.path(project_root, records$public_path)
@@ -57,6 +58,7 @@ validate_site_inputs <- function(project_root = ".") {
     "methods.Rmd",
     sprintf("figure_%02d.Rmd", 1:5),
     "table_01.Rmd",
+    "table_02.Rmd",
     "supplementary.Rmd",
     "supplementary_timeseries.Rmd",
     "supplementary_wave_maps.Rmd",
