@@ -1,0 +1,1694 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Table 2: Excess deaths per 100,000 by sex and wave</title>
+
+<script src="site_libs/header-attrs-2.30/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/readable.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<script src="site_libs/navigation-1.1/codefolding.js"></script>
+<link href="site_libs/highlightjs-9.12.0/textmate.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<link href="site_libs/pagedtable-1.1/css/pagedtable.css" rel="stylesheet" />
+<script src="site_libs/pagedtable-1.1/js/pagedtable.js"></script>
+<link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
+<link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
+
+<link rel="icon" href="https://github.com/workflowr/workflowr-assets/raw/main/img/reproducible.png">
+<!-- Add a small amount of space between sections. -->
+<style type="text/css">
+div.section {
+  padding-top: 12px;
+}
+</style>
+
+
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+<link rel="stylesheet" href="custom.css" type="text/css" />
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+<style type="text/css">
+.code-folding-btn { margin-bottom: 4px; }
+</style>
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">COVID-19 Excess Mortality</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Overview</a>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Analyses
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="regional_analyses.html">Regional analyses</a>
+    </li>
+    <li>
+      <a href="methods.html">Statistical methods</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Manuscript
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="figure_01.html">Figure 1</a>
+    </li>
+    <li>
+      <a href="figure_02.html">Figure 2</a>
+    </li>
+    <li>
+      <a href="figure_03.html">Figure 3</a>
+    </li>
+    <li>
+      <a href="figure_04.html">Figure 4</a>
+    </li>
+    <li>
+      <a href="figure_05.html">Figure 5</a>
+    </li>
+    <li>
+      <a href="table_01.html">Table 1</a>
+    </li>
+    <li>
+      <a href="table_02.html">Table 2</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Supplementary
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="supplementary.html">Overview and downloads</a>
+    </li>
+    <li>
+      <a href="supplementary_timeseries.html">Time-series explorer</a>
+    </li>
+    <li>
+      <a href="supplementary_wave_maps.html">Wave-map explorer</a>
+    </li>
+    <li>
+      <a href="supplementary_vaccination_groups.html">Vaccination-group explorer</a>
+    </li>
+    <li>
+      <a href="supplementary_table_explorer.html">Table explorer</a>
+    </li>
+  </ul>
+</li>
+<li class="dropdown">
+  <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Reproducibility
+     
+    <span class="caret"></span>
+  </a>
+  <ul class="dropdown-menu" role="menu">
+    <li>
+      <a href="data_sources.html">Data sources</a>
+    </li>
+    <li>
+      <a href="reproduction.html">Reproduce the analysis</a>
+    </li>
+  </ul>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        <li>
+  <a href="https://github.com/AgueroZZ/covid_script">
+    <span class="fa fa-github"></span>
+     
+  </a>
+</li>
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+<div class="btn-group pull-right float-right">
+<button type="button" class="btn btn-default btn-xs btn-secondary btn-sm dropdown-toggle" data-toggle="dropdown" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span>Code</span> <span class="caret"></span></button>
+<ul class="dropdown-menu dropdown-menu-right" style="min-width: 50px;">
+<li><a id="rmd-show-all-code" href="#">Show All Code</a></li>
+<li><a id="rmd-hide-all-code" href="#">Hide All Code</a></li>
+</ul>
+</div>
+
+
+
+<h1 class="title toc-ignore">Table 2: Excess deaths per 100,000 by sex
+and wave</h1>
+
+</div>
+
+
+<p>
+<button type="button" class="btn btn-default btn-workflowr btn-workflowr-report" data-toggle="collapse" data-target="#workflowr-report">
+<span class="glyphicon glyphicon-list" aria-hidden="true"></span>
+workflowr <span class="glyphicon glyphicon-ok text-success"
+aria-hidden="true"></span>
+</button>
+</p>
+<div id="workflowr-report" class="collapse">
+<ul class="nav nav-tabs">
+<li class="active">
+<a data-toggle="tab" href="#summary">Summary</a>
+</li>
+<li>
+<a data-toggle="tab" href="#checks"> Checks <span
+class="glyphicon glyphicon-ok text-success" aria-hidden="true"></span>
+</a>
+</li>
+<li>
+<a data-toggle="tab" href="#versions">Past versions</a>
+</li>
+</ul>
+<div class="tab-content">
+<div id="summary" class="tab-pane fade in active">
+<p>
+<strong>Last updated:</strong> 2026-12-12
+</p>
+<p>
+<strong>Checks:</strong> <span
+class="glyphicon glyphicon-ok text-success" aria-hidden="true"></span> 7
+<span class="glyphicon glyphicon-exclamation-sign text-danger"
+aria-hidden="true"></span> 0
+</p>
+<p>
+<strong>Knit directory:</strong> <code>covid_script/</code> <span
+class="glyphicon glyphicon-question-sign" aria-hidden="true"
+title="This is the local directory in which the code in this file was executed.">
+</span>
+</p>
+<p>
+This reproducible <a href="https://rmarkdown.rstudio.com">R Markdown</a>
+analysis was created with <a
+  href="https://github.com/workflowr/workflowr">workflowr</a> (version
+1.7.2). The <em>Checks</em> tab describes the reproducibility checks
+that were applied when the results were created. The <em>Past
+versions</em> tab lists the development history.
+</p>
+<hr>
+</div>
+<div id="checks" class="tab-pane fade">
+<div id="workflowr-checks" class="panel-group">
+<div class="panel panel-default">
+<div class="panel-heading">
+<p class="panel-title">
+<a data-toggle="collapse" data-parent="#workflowr-checks" href="#strongRMarkdownfilestronguptodate">
+<span class="glyphicon glyphicon-ok text-success"
+aria-hidden="true"></span> <strong>R Markdown file:</strong> up-to-date
+</a>
+</p>
+</div>
+<div id="strongRMarkdownfilestronguptodate"
+class="panel-collapse collapse">
+<div class="panel-body">
+<p>Great! Since the R Markdown file has been committed to the Git
+repository, you know the exact version of the code that produced these
+results.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<p class="panel-title">
+<a data-toggle="collapse" data-parent="#workflowr-checks" href="#strongEnvironmentstrongempty">
+<span class="glyphicon glyphicon-ok text-success"
+aria-hidden="true"></span> <strong>Environment:</strong> empty </a>
+</p>
+</div>
+<div id="strongEnvironmentstrongempty" class="panel-collapse collapse">
+<div class="panel-body">
+<p>Great job! The global environment was empty. Objects defined in the
+global environment can affect the analysis in your R Markdown file in
+unknown ways. For reproduciblity it’s best to always run the code in an
+empty environment.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<p class="panel-title">
+<a data-toggle="collapse" data-parent="#workflowr-checks" href="#strongSeedstrongcodesetseed20260831code">
+<span class="glyphicon glyphicon-ok text-success"
+aria-hidden="true"></span> <strong>Seed:</strong>
+<code>set.seed(20260831)</code> </a>
+</p>
+</div>
+<div id="strongSeedstrongcodesetseed20260831code"
+class="panel-collapse collapse">
+<div class="panel-body">
+<p>The command <code>set.seed(20260831)</code> was run prior to running
+the code in the R Markdown file. Setting a seed ensures that any results
+that rely on randomness, e.g. subsampling or permutations, are
+reproducible.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<p class="panel-title">
+<a data-toggle="collapse" data-parent="#workflowr-checks" href="#strongSessioninformationstrongrecorded">
+<span class="glyphicon glyphicon-ok text-success"
+aria-hidden="true"></span> <strong>Session information:</strong>
+recorded </a>
+</p>
+</div>
+<div id="strongSessioninformationstrongrecorded"
+class="panel-collapse collapse">
+<div class="panel-body">
+<p>Great job! Recording the operating system, R version, and package
+versions is critical for reproducibility.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<p class="panel-title">
+<a data-toggle="collapse" data-parent="#workflowr-checks" href="#strongCachestrongnone">
+<span class="glyphicon glyphicon-ok text-success"
+aria-hidden="true"></span> <strong>Cache:</strong> none </a>
+</p>
+</div>
+<div id="strongCachestrongnone" class="panel-collapse collapse">
+<div class="panel-body">
+<p>Nice! There were no cached chunks for this analysis, so you can be
+confident that you successfully produced the results during this
+run.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<p class="panel-title">
+<a data-toggle="collapse" data-parent="#workflowr-checks" href="#strongFilepathsstrongrelative">
+<span class="glyphicon glyphicon-ok text-success"
+aria-hidden="true"></span> <strong>File paths:</strong> relative </a>
+</p>
+</div>
+<div id="strongFilepathsstrongrelative" class="panel-collapse collapse">
+<div class="panel-body">
+<p>Great job! Using relative paths to the files within your workflowr
+project makes it easier to run your code on other machines.</p>
+</div>
+</div>
+</div>
+<div class="panel panel-default">
+<div class="panel-heading">
+<p class="panel-title">
+<a data-toggle="collapse" data-parent="#workflowr-checks" href="#strongRepositoryversionstrongahrefhttpsgithubcomAgueroZZcovidscripttree23c251ca17b1c5190cece89c1888de6f45bab6abtargetblank23c251ca">
+<span class="glyphicon glyphicon-ok text-success"
+aria-hidden="true"></span> <strong>Repository version:</strong>
+<a href="https://github.com/AgueroZZ/covid_script/tree/23c251ca17b1c5190cece89c1888de6f45bab6ab" target="_blank">23c251c</a>
+</a>
+</p>
+</div>
+<div
+id="strongRepositoryversionstrongahrefhttpsgithubcomAgueroZZcovidscripttree23c251ca17b1c5190cece89c1888de6f45bab6abtargetblank23c251ca"
+class="panel-collapse collapse">
+<div class="panel-body">
+<p>
+Great! You are using Git for version control. Tracking code development
+and connecting the code version to the results is critical for
+reproducibility.
+</p>
+<p>
+The results in this page were generated with repository version
+<a href="https://github.com/AgueroZZ/covid_script/tree/23c251ca17b1c5190cece89c1888de6f45bab6ab" target="_blank">23c251c</a>.
+See the <em>Past versions</em> tab to see a history of the changes made
+to the R Markdown and HTML files.
+</p>
+<p>
+Note that you need to be careful to ensure that all relevant files for
+the analysis have been committed to Git prior to generating the results
+(you can use <code>wflow_publish</code> or
+<code>wflow_git_commit</code>). workflowr only checks the R Markdown
+file, but you know if there are other scripts or data files that it
+depends on. Below is the status of the Git repository when the results
+were generated:
+</p>
+<pre><code>
+Ignored paths: 12
+</code></pre>
+<p>
+Note that any generated files, e.g. HTML, png, CSS, etc., are not
+included in this status report because it is ok for generated content to
+have uncommitted changes.
+</p>
+</div>
+</div>
+</div>
+</div>
+<hr>
+</div>
+<div id="versions" class="tab-pane fade">
+<p>
+These are the previous versions of the repository in which changes were
+made to the R Markdown (<code>analysis/table_02.Rmd</code>) and HTML
+(<code>docs/table_02.html</code>) files. If you’ve configured a remote
+Git repository (see <code>?wflow_git_remote</code>), click on the
+hyperlinks in the table below to view the files as they were in that
+past version.
+</p>
+<div class="table-responsive">
+<table class="table table-condensed table-hover">
+<thead>
+<tr>
+<th>
+File
+</th>
+<th>
+Version
+</th>
+<th>
+Author
+</th>
+<th>
+Date
+</th>
+<th>
+Message
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+Rmd
+</td>
+<td>
+<a href="https://github.com/AgueroZZ/covid_script/blob/23c251ca17b1c5190cece89c1888de6f45bab6ab/analysis/table_02.Rmd" target="_blank">23c251c</a>
+</td>
+<td>
+Ziang Zhang
+</td>
+<td>
+2026-12-12
+</td>
+<td>
+Add sex-specific excess deaths per 100,000 in Table 2 and update Figure
+5 for US ages 45–64
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr>
+</div>
+</div>
+</div>
+<div id="rates-caption" class="table-caption">
+<strong>Table 2.</strong> Cumulative excess deaths per 100,000 people by
+sex and pandemic wave in selected European countries (ages 60–79) and US
+states (ages 65–84). Values are posterior medians for males (M) and
+females (F). Within each region, rows are ordered by decreasing
+vaccination coverage on July 1, 2021.
+</div>
+<div style="overflow-x:auto" role="region"
+aria-labelledby="rates-caption" tabindex="0">
+<table class="table table-condensed" aria-labelledby="rates-caption" style="display:table;white-space:nowrap">
+<thead>
+<tr>
+<th scope="col" style="position:sticky;left:0;background:#fff;text-align:left">
+Geography
+</th>
+<th scope="col">
+Vaccinated<br>per 100
+</th>
+<th scope="col">
+Group
+</th>
+<th scope="col">
+Initial
+</th>
+<th scope="col">
+Alpha
+</th>
+<th scope="col">
+Delta
+</th>
+<th scope="col">
+Omicron
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="age-band">
+<th scope="rowgroup" colspan="7" style="background:#f0f4f8;text-align:left;color:#243b53">
+<span style="position:sticky;left:5px">Europe (ages 60–79)</span>
+</th>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+BE
+</th>
+<td>
+63.15
+</td>
+<td>
+high
+</td>
+<td>
+M: 163.2; F: 79.4
+</td>
+<td>
+M: 176.3; F: 77.4
+</td>
+<td>
+M: 147.9; F: 61.1
+</td>
+<td>
+M: 335.6; F: 228.3
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+IT
+</th>
+<td>
+58.79
+</td>
+<td>
+high
+</td>
+<td>
+M: 191.5; F: 70.0
+</td>
+<td>
+M: 333.7; F: 130.5
+</td>
+<td>
+M: 69.9; F: 48.8
+</td>
+<td>
+M: 200.7; F: 137.8
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+FI
+</th>
+<td>
+58.28
+</td>
+<td>
+high
+</td>
+<td>
+M: 18.0; F: 30.8
+</td>
+<td>
+M: 46.4; F: 1.0
+</td>
+<td>
+M: 101.8; F: 42.1
+</td>
+<td>
+M: 481.2; F: 319.9
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+HU
+</th>
+<td>
+55.05
+</td>
+<td>
+high
+</td>
+<td>
+M: -0.8; F: 48.9
+</td>
+<td>
+M: 852.5; F: 440.8
+</td>
+<td>
+M: 379.4; F: 218.0
+</td>
+<td>
+M: -157.7; F: -6.4
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+ES
+</th>
+<td>
+54.56
+</td>
+<td>
+high
+</td>
+<td>
+M: 266.9; F: 125.9
+</td>
+<td>
+M: 180.4; F: 96.0
+</td>
+<td>
+M: 99.7; F: 49.8
+</td>
+<td>
+M: 349.6; F: 275.9
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+AT
+</th>
+<td>
+53.48
+</td>
+<td>
+high
+</td>
+<td>
+M: 15.1; F: 2.6
+</td>
+<td>
+M: 148.5; F: 58.8
+</td>
+<td>
+M: 113.3; F: 60.6
+</td>
+<td>
+M: 110.0; F: 18.2
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+DK
+</th>
+<td>
+53.29
+</td>
+<td>
+high
+</td>
+<td>
+M: -27.6; F: 7.2
+</td>
+<td>
+M: -32.2; F: 0.2
+</td>
+<td>
+M: 61.2; F: 54.2
+</td>
+<td>
+M: -66.6; F: 112.4
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+PT
+</th>
+<td>
+53.12
+</td>
+<td>
+high
+</td>
+<td>
+M: 96.8; F: 69.9
+</td>
+<td>
+M: 292.3; F: 139.4
+</td>
+<td>
+M: 55.1; F: 49.5
+</td>
+<td>
+M: 305.8; F: 244.1
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+RS
+</th>
+<td>
+39.21
+</td>
+<td>
+low
+</td>
+<td>
+M: 228.9; F: 108.0
+</td>
+<td>
+M: 1179.7; F: 597.8
+</td>
+<td>
+M: 776.9; F: 593.4
+</td>
+<td>
+M: -126.6; F: 233.0
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+HR
+</th>
+<td>
+36.94
+</td>
+<td>
+low
+</td>
+<td>
+M: 81.7; F: 89.9
+</td>
+<td>
+M: 624.0; F: 341.3
+</td>
+<td>
+M: 506.2; F: 281.7
+</td>
+<td>
+M: 633.1; F: 479.0
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+SK
+</th>
+<td>
+36.55
+</td>
+<td>
+low
+</td>
+<td>
+M: 62.4; F: 45.2
+</td>
+<td>
+M: 1056.1; F: 574.0
+</td>
+<td>
+M: 416.8; F: 312.9
+</td>
+<td>
+M: 55.1; F: 82.5
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+LV
+</th>
+<td>
+33.98
+</td>
+<td>
+low
+</td>
+<td>
+M: 93.2; F: 54.6
+</td>
+<td>
+M: 597.5; F: 281.1
+</td>
+<td>
+M: 632.7; F: 330.9
+</td>
+<td>
+M: 884.2; F: 335.3
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+RO
+</th>
+<td>
+24.05
+</td>
+<td>
+low
+</td>
+<td>
+M: 233.7; F: 114.8
+</td>
+<td>
+M: 870.8; F: 471.0
+</td>
+<td>
+M: 727.4; F: 549.5
+</td>
+<td>
+M: -338.5; F: 73.6
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+BG
+</th>
+<td>
+14.18
+</td>
+<td>
+low
+</td>
+<td>
+M: 67.6; F: 64.4
+</td>
+<td>
+M: 1519.7; F: 809.2
+</td>
+<td>
+M: 1054.0; F: 739.7
+</td>
+<td>
+M: 346.6; F: 262.3
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+AM
+</th>
+<td>
+2.10
+</td>
+<td>
+low
+</td>
+<td>
+M: 481.6; F: 178.3
+</td>
+<td>
+M: 1362.9; F: 617.1
+</td>
+<td>
+M: 818.7; F: 579.2
+</td>
+<td>
+M: 1392.8; F: 481.2
+</td>
+</tr>
+</tbody>
+<tbody>
+<tr class="age-band">
+<th scope="rowgroup" colspan="7" style="background:#f0f4f8;text-align:left;color:#243b53">
+<span style="position:sticky;left:5px">United States (ages 65–84)</span>
+</th>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+Massachusetts
+</th>
+<td>
+70.52
+</td>
+<td>
+high
+</td>
+<td>
+M: 380.6; F: 280.5
+</td>
+<td>
+M: 196.9; F: 94.3
+</td>
+<td>
+M: 148.1; F: 134.5
+</td>
+<td>
+M: 254.3; F: 270.2
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+Connecticut
+</th>
+<td>
+67.10
+</td>
+<td>
+high
+</td>
+<td>
+M: 375.2; F: 335.2
+</td>
+<td>
+M: 224.9; F: 178.4
+</td>
+<td>
+M: 124.9; F: 117.7
+</td>
+<td>
+M: 69.5; F: 325.2
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+New Mexico
+</th>
+<td>
+63.02
+</td>
+<td>
+high
+</td>
+<td>
+M: 169.4; F: 236.8
+</td>
+<td>
+M: 547.2; F: 385.2
+</td>
+<td>
+M: 422.8; F: 330.9
+</td>
+<td>
+M: 367.2; F: 497.1
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+New Jersey
+</th>
+<td>
+62.95
+</td>
+<td>
+high
+</td>
+<td>
+M: 727.5; F: 456.4
+</td>
+<td>
+M: 437.9; F: 224.6
+</td>
+<td>
+M: 104.2; F: 128.7
+</td>
+<td>
+M: 144.1; F: 221.9
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+Pennsylvania
+</th>
+<td>
+62.87
+</td>
+<td>
+high
+</td>
+<td>
+M: 255.3; F: 201.7
+</td>
+<td>
+M: 515.6; F: 293.9
+</td>
+<td>
+M: 370.4; F: 247.3
+</td>
+<td>
+M: 408.1; F: 358.5
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+Maryland
+</th>
+<td>
+62.03
+</td>
+<td>
+high
+</td>
+<td>
+M: 392.8; F: 249.0
+</td>
+<td>
+M: 344.4; F: 219.1
+</td>
+<td>
+M: 168.4; F: 118.5
+</td>
+<td>
+M: 267.2; F: 135.9
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+Tennessee
+</th>
+<td>
+41.75
+</td>
+<td>
+low
+</td>
+<td>
+M: 297.2; F: 213.3
+</td>
+<td>
+M: 525.5; F: 397.9
+</td>
+<td>
+M: 470.4; F: 421.8
+</td>
+<td>
+M: 331.8; F: 579.8
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+Alabama
+</th>
+<td>
+40.03
+</td>
+<td>
+low
+</td>
+<td>
+M: 426.7; F: 327.2
+</td>
+<td>
+M: 700.4; F: 440.4
+</td>
+<td>
+M: 443.0; F: 345.8
+</td>
+<td>
+M: 261.3; F: 377.4
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+Idaho
+</th>
+<td>
+39.60
+</td>
+<td>
+low
+</td>
+<td>
+M: 128.1; F: 103.2
+</td>
+<td>
+M: 291.1; F: 161.9
+</td>
+<td>
+M: 487.7; F: 354.9
+</td>
+<td>
+M: 252.9; F: 304.2
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+Louisiana
+</th>
+<td>
+38.50
+</td>
+<td>
+low
+</td>
+<td>
+M: 688.3; F: 466.2
+</td>
+<td>
+M: 522.9; F: 261.2
+</td>
+<td>
+M: 476.2; F: 305.2
+</td>
+<td>
+M: 458.0; F: 273.4
+</td>
+</tr>
+<tr>
+<th scope="row" style="position:sticky;left:0;background:#fff;text-align:left">
+Mississippi
+</th>
+<td>
+36.27
+</td>
+<td>
+low
+</td>
+<td>
+M: 549.1; F: 432.4
+</td>
+<td>
+M: 609.9; F: 446.2
+</td>
+<td>
+M: 387.7; F: 399.5
+</td>
+<td>
+M: 179.1; F: 521.4
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>
+For each age and sex group, we divided excess deaths by the mean
+population over the observed weeks or months of each wave and multiplied
+by 100,000. Negative values indicate fewer deaths than expected.
+</p>
+<p>
+The first three waves were Initial (March–October 2020), Alpha (November
+2020–June 2021) and Delta (July–December 2021). Omicron ran from January
+2022 through March 2024 in Europe and August 2023 in the US. Spain
+contributed 34 of 35 weeks in Alpha and Serbia contributed 100 of 117
+weeks in Omicron.
+</p>
+<p>
+We weighted annual midyear populations by the number of observed days in
+each year. European denominators use the United Nations
+<a href="https://population.un.org/wpp/">World Population Prospects
+2024</a> (medium projection for 2024). US denominators use the
+<a href="https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-detail.html">
+US Census Bureau’s Vintage 2025 state population estimates</a>.
+</p>
+<div class="publication-links">
+<a href="assets/tables/table_02_wave_excess_rates.csv">Download CSV</a>
+· <a href="assets/tables/table_02_wave_excess_rates.html">Open
+standalone HTML table</a>
+</div>
+<div id="reproducible-code" class="section level2">
+<h2>Reproducible code</h2>
+<p>The calculation uses the same jurisdictions, age groups and observed
+periods as <a href="table_01.html">Table 1</a>. It combines the <a
+href="assets/supplementary/downloads/wave_summary.csv">wave
+summaries</a> with annual population estimates. To reproduce the table,
+run <code
+style="white-space:normal;overflow-wrap:anywhere">Rscript scripts/reporting/table_02_wave_excess_rates.R --download</code>
+from the repository root. The script checks both population files
+against their SHA-256 hashes.</p>
+<pre class="r"><code>#!/usr/bin/env Rscript
+
+# Run from the project root. Use --download once to obtain the two public
+# population files. All mortality inputs are saved summaries used by Table 1.
+source(&quot;scripts/data_access/common.R&quot;)
+args &lt;- commandArgs(trailingOnly = TRUE)
+if (length(args) &amp;&amp; !identical(args, &quot;--download&quot;)) stop(&quot;Expected --download or no arguments.&quot;)
+cache &lt;- prepare_download_directory(&quot;provider_downloads/table_02&quot;)
+out &lt;- &quot;output/tables/table_02&quot;
+bundle &lt;- &quot;docs/assets/supplementary&quot;
+waves &lt;- c(&quot;initial&quot;, &quot;alpha&quot;, &quot;delta&quot;, &quot;omicron&quot;)
+
+population_file &lt;- function(url, sha256) {
+  path &lt;- file.path(cache, basename(url))
+  if (!file.exists(path) &amp;&amp; &quot;--download&quot; %in% args) download_provider_file(url, path)
+  if (!file.exists(path)) stop(&quot;Missing &quot;, path, &quot;. Run with --download.&quot;)
+  if (digest::digest(file = path, algo = &quot;sha256&quot;) != sha256) {
+    stop(&quot;Population file differs from the version used for Table 2: &quot;, path)
+  }
+  path
+}
+
+un &lt;- population_file(
+  paste0(&quot;https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/&quot;,
+         &quot;CSV_FILES/WPP2024_PopulationByAge5GroupSex_Medium.csv.gz&quot;),
+  &quot;a04d7d1486a5eb2832cc812d599448f0a71e8ac9e1e7e6fa4066673d6a2487cd&quot;
+)
+us &lt;- population_file(
+  paste0(&quot;https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/&quot;,
+         &quot;state/asrh/sc-est2025-alldata6.csv&quot;),
+  &quot;505fd45bfb15b96c0da1d67cf54d47b3b4cb8765a7814de6e0629dabd13258aa&quot;
+)
+table1 &lt;- read.csv(&quot;tables/manuscript/table_01_wave_pscores.csv&quot;)
+summary_data &lt;- read.csv(file.path(bundle, &quot;downloads/wave_summary.csv&quot;))
+europe &lt;- table1$geography[table1$region_set == &quot;Europe&quot;]
+states &lt;- table1$geography[table1$region_set == &quot;United States&quot;]
+stopifnot(length(europe) == 15, length(states) == 11, !anyDuplicated(table1$geography))
+
+# WPP 2024 reports July 1 populations in thousands. Retain the four age
+# bands 60–64 through 75–79. The 2024 population is a medium projection.
+read_wpp &lt;- function(path) {
+  stream &lt;- gzfile(path, &quot;rt&quot;, encoding = &quot;UTF-8&quot;)
+  on.exit(close(stream))
+  rows &lt;- readLines(stream, 1L)
+  repeat {
+    chunk &lt;- readLines(stream, 50000L)
+    if (!length(chunk)) break
+    rows &lt;- c(rows, grep(&quot;,Medium,202[0-4],&quot;, chunk, value = TRUE))
+  }
+  x &lt;- read.csv(text = rows, check.names = FALSE)
+  x &lt;- subset(x, ISO2_code %in% europe &amp; LocTypeName == &quot;Country/Area&quot; &amp;
+                AgeGrpStart %in% c(60, 65, 70, 75))
+  stopifnot(all(x$AgeGrpSpan == 5), all(x$Variant == &quot;Medium&quot;),
+            nrow(x) == length(europe) * 5 * 4,
+            !anyDuplicated(x[c(&quot;ISO2_code&quot;, &quot;Time&quot;, &quot;AgeGrpStart&quot;)]),
+            all(abs(x$PopMale + x$PopFemale - x$PopTotal) &lt; 0.0011))
+  aggregate(cbind(male = round(x$PopMale * 1000), female = round(x$PopFemale * 1000)),
+            list(geography = x$ISO2_code, year = x$Time), sum)
+}
+
+# Vintage 2025 resident population. ORIGIN 0 includes all Hispanic origins.
+# The six race categories partition the population at each single year of age.
+read_states &lt;- function(path) {
+  x &lt;- read.csv(path)
+  x &lt;- subset(x, NAME %in% states &amp; SUMLEV == 40 &amp; ORIGIN == 0 &amp; AGE %in% 65:84)
+  stopifnot(all(x$RACE %in% 1:6), all(x$SEX %in% 0:2),
+            nrow(x) == length(states) * 3 * 6 * 20,
+            !anyDuplicated(x[c(&quot;NAME&quot;, &quot;SEX&quot;, &quot;RACE&quot;, &quot;AGE&quot;)]))
+  do.call(rbind, lapply(2020:2023, function(y) {
+    n &lt;- tapply(x[[paste0(&quot;POPESTIMATE&quot;, y)]], list(x$NAME, x$SEX), sum)
+    stopifnot(all(n[, &quot;1&quot;] + n[, &quot;2&quot;] == n[, &quot;0&quot;]))
+    data.frame(geography = rownames(n), year = y, male = n[, &quot;1&quot;], female = n[, &quot;2&quot;])
+  }))
+}
+pop &lt;- rbind(read_wpp(un), read_states(us))
+stopifnot(nrow(pop) == 119, all(pop$male &gt; 0), all(pop$female &gt; 0))
+
+# The wave label is assigned by the same date as in the frozen summary.
+# Include every day of each reported week (Monday start) or calendar month
+# (month-end label), including days across a year boundary. Gaps add no days.
+observed_days &lt;- function(dates, frequency) {
+  if (frequency == &quot;weekly&quot;) {
+    stopifnot(all(format(dates, &quot;%u&quot;) == &quot;1&quot;))
+    first &lt;- dates
+    size &lt;- rep(7L, length(dates))
+  } else {
+    stopifnot(frequency == &quot;monthly&quot;, all(format(dates + 1, &quot;%d&quot;) == &quot;01&quot;))
+    first &lt;- as.Date(format(dates, &quot;%Y-%m-01&quot;))
+    size &lt;- as.integer(format(dates, &quot;%d&quot;))
+  }
+  days &lt;- rep(first, size) + sequence(size) - 1L
+  stopifnot(!anyDuplicated(days))
+  days
+}
+
+estimate &lt;- function(row, series, population) {
+  dates &lt;- as.Date(unlist(series$date))
+  keep &lt;- dates &gt;= as.Date(row$start) &amp; dates &lt; as.Date(row$end_exclusive)
+  stopifnot(row$status == &quot;success&quot;, row$frequency == series$frequency,
+            sum(keep) == row$observed_periods,
+            sum(unlist(series$observed)[keep]) == row$observed_deaths,
+            row$observed_deaths - row$expected_median == row$delta_median)
+  days &lt;- observed_days(dates[keep], row$frequency)
+  year &lt;- as.integer(format(days, &quot;%Y&quot;))
+  # This denominator is a mean population, not accumulated person-time.
+  denominator &lt;- mean(population[[row$sex]][match(year, population$year)])
+  rate &lt;- 1e5 * row$delta_median / denominator
+  stopifnot(is.finite(rate), denominator &gt; 0)
+  data.frame(
+    geography = row$geography, age_group = row$age_group, wave = row$wave,
+    sex = row$sex, frequency = row$frequency, first_day = min(days), last_day = max(days),
+    observed_periods = row$observed_periods, observed_days = length(days),
+    observed_deaths = row$observed_deaths, expected_median = row$expected_median,
+    excess_median = row$delta_median, mean_population = denominator,
+    excess_per_100000 = rate, p_median = row$p_median
+  )
+}
+
+table2 &lt;- table1
+details &lt;- list()
+for (i in seq_len(nrow(table1))) {
+  geo &lt;- table1$geography[i]
+  age &lt;- table1$estimand_age_group[i]
+  family &lt;- if (geo %in% europe) &quot;europe&quot; else &quot;us_sex&quot;
+  stopifnot(age == if (geo %in% europe) &quot;60-79&quot; else &quot;65-84&quot;)
+  slug &lt;- gsub(&quot; &quot;, &quot;-&quot;, tolower(geo))
+  path &lt;- file.path(bundle, &quot;series&quot;, family, paste0(slug, &quot;.json&quot;))
+  series &lt;- jsonlite::read_json(path)$series
+  ids &lt;- vapply(series, function(s) s$analysis_id, character(1))
+  rows &lt;- subset(summary_data, analysis_family == family &amp; geography == geo &amp;
+                   age_group == age &amp; sex %in% c(&quot;male&quot;, &quot;female&quot;))
+  population &lt;- subset(pop, geography == geo)
+  for (w in waves) {
+    pair &lt;- subset(rows, wave == w)
+    stopifnot(nrow(pair) == 2, setequal(pair$sex, c(&quot;male&quot;, &quot;female&quot;)))
+    pair &lt;- pair[match(c(&quot;male&quot;, &quot;female&quot;), pair$sex), ]
+    scores &lt;- sprintf(&quot;M: %.3f; F: %.3f&quot;, pair$p_median[1], pair$p_median[2])
+    stopifnot(scores == table1[[w]][i])
+    result &lt;- do.call(rbind, lapply(1:2, function(j) {
+      s &lt;- series[[match(pair$analysis_id[j], ids)]]
+      estimate(pair[j, ], s, population)
+    }))
+    rates &lt;- result$excess_per_100000
+    table2[[w]][i] &lt;- sprintf(&quot;M: %.1f; F: %.1f&quot;, rates[1], rates[2])
+    details[[length(details) + 1L]] &lt;- result
+  }
+}
+detail &lt;- do.call(rbind, details)
+stopifnot(nrow(detail) == 208, !anyNA(detail),
+          !anyDuplicated(detail[c(&quot;geography&quot;, &quot;wave&quot;, &quot;sex&quot;)]))
+dir.create(out, recursive = TRUE, showWarnings = FALSE)
+readr::write_csv(table2, file.path(out, &quot;table_02_wave_excess_rates.csv&quot;))
+readr::write_csv(detail, file.path(out, &quot;table_02_estimates.csv&quot;))
+readr::write_csv(pop, file.path(out, &quot;table_02_annual_population.csv&quot;))
+message(&quot;Verified all 208 Table 1 P-scores and wrote Table 2 to &quot;, out)</code></pre>
+<br>
+<p>
+<button type="button" class="btn btn-default btn-workflowr btn-workflowr-sessioninfo" data-toggle="collapse" data-target="#workflowr-sessioninfo" style="display: block;">
+<span class="glyphicon glyphicon-wrench" aria-hidden="true"></span>
+Session information
+</button>
+</p>
+<div id="workflowr-sessioninfo" class="collapse">
+<pre class="r"><code>sessionInfo()</code></pre>
+<pre><code>R version 4.5.1 (2025-06-13)
+Platform: aarch64-apple-darwin20
+Running under: macOS Sequoia 15.6.1
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: America/Chicago
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices datasets  utils     methods   base     
+
+loaded via a namespace (and not attached):
+ [1] vctrs_0.7.3     cli_3.6.6       knitr_1.50      rlang_1.2.0    
+ [5] xfun_0.55       stringi_1.8.9   otel_0.2.0      renv_1.1.5     
+ [9] promises_1.5.0  jsonlite_2.0.0  workflowr_1.7.2 glue_1.8.1     
+[13] rprojroot_2.1.1 git2r_0.36.2    htmltools_0.5.9 httpuv_1.6.16  
+[17] sass_0.4.10     rmarkdown_2.30  evaluate_1.0.5  jquerylib_0.1.4
+[21] tibble_3.3.1    fastmap_1.2.0   yaml_2.3.12     lifecycle_1.0.5
+[25] whisker_0.4.1   stringr_1.6.0   compiler_4.5.1  fs_1.6.6       
+[29] Rcpp_1.1.1-1.1  pkgconfig_2.0.3 here_1.0.2      later_1.4.4    
+[33] digest_0.6.39   R6_2.6.1        pillar_1.11.1   magrittr_2.0.5 
+[37] bslib_0.9.0     tools_4.5.1     cachem_1.1.0   </code></pre>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+<!-- Adjust MathJax settings so that all math formulae are shown using
+TeX fonts only; see
+https://docs.mathjax.org/en/latest/web/configuration.html. This will make
+the presentation more consistent at the cost of the webpage sometimes
+taking slightly longer to load. Note that this only works because the
+footer is added to webpages before the MathJax javascript. -->
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    "HTML-CSS": { availableFonts: ["TeX"] }
+  });
+</script>
+
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+<script>
+$(document).ready(function () {
+  window.initializeCodeFolding("hide" === "show");
+});
+</script>
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2,h3",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = true;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>
